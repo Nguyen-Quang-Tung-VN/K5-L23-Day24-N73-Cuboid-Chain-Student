@@ -1,61 +1,61 @@
 qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
-QC-N73-001,L1,s01f11,3901,Car,22.69,0,,,,1,camera confirmation pending
-QC-N73-002,L1,s01f11,3902,Car,5.31,0,,,,1,camera confirmation pending
-QC-N73-003,L1,s01f11,3903,Car,34.89,0,,,,1,camera confirmation pending
-QC-N73-004,L1,s01f11,3904,Car,23.59,0,,,,1,camera confirmation pending
-QC-N73-005,L1,s01f11,3905,Car,12.08,0,,,,1,camera confirmation pending
-QC-N73-006,L1,s01f11,3906,Car,23.75,0,,,,1,camera confirmation pending
-QC-N73-007,L1,s01f11,3907,Car,20.61,0,,,,1,camera confirmation pending
-QC-N73-008,L1,s01f11,3908,Car,15.11,0,,,,1,camera confirmation pending
-QC-N73-009,L1,s01f11,3910,Car,19.11,0,,,,1,camera confirmation pending
-QC-N73-010,L1,s01f11,3913,Car,47.29,0,,,,1,camera confirmation pending
-QC-N73-011,L1,s01f11,3915,Car,0.23,0,,,,1,camera confirmation pending
-QC-N73-012,L1,s01f11,4108,Bus,33.97,0,,,,1,camera confirmation pending
-QC-N73-013,L1,s01f37,3933,Car,10.36,0,,,,1,camera confirmation pending
-QC-N73-014,L1,s01f37,3934,Car,7.68,0,,,,1,camera confirmation pending
-QC-N73-015,L1,s01f37,3935,Car,35.81,0,,,,1,camera confirmation pending
-QC-N73-016,L1,s01f37,3936,Car,21.34,0,,,,1,camera confirmation pending
-QC-N73-017,L1,s01f37,3937,Cyclist,34.65,0,,,,1,camera confirmation pending
-QC-N73-018,L1,s01f37,3939,Cyclist,12.27,0,,,,1,camera confirmation pending
-QC-N73-019,L1,s01f37,3941,Cyclist,39.19,0,,,,1,camera confirmation pending
-QC-N73-020,L1,s01f37,3942,Cyclist,17.76,0,,,,1,camera confirmation pending
-QC-N73-021,L2,s03f10,6616,Car,4.99,0,,,,1,camera confirmation pending
-QC-N73-022,L2,s03f10,6617,Car,5.87,0,,,,1,camera confirmation pending
-QC-N73-023,L2,s03f10,6618,Car,8.78,0,,,,1,camera confirmation pending
-QC-N73-024,L2,s03f10,6619,Car,3.68,0,,,,1,camera confirmation pending
-QC-N73-025,L2,s03f10,6620,Car,16.04,0,,,,1,camera confirmation pending
-QC-N73-026,L2,s03f10,6621,Car,10.09,0,,,,1,camera confirmation pending
-QC-N73-027,L2,s03f10,6622,Car,37.81,0,,,,1,camera confirmation pending
-QC-N73-028,L2,s03f10,6623,Car,6.97,0,,,,1,camera confirmation pending
-QC-N73-029,L2,s03f10,6624,Car,27.42,0,,,,1,camera confirmation pending
-QC-N73-030,L2,s03f10,6629,Cyclist,17.82,0,,,,1,camera confirmation pending
-QC-N73-031,L2,s03f10,6630,Pedestrian,33.88,0,,,,1,camera confirmation pending
-QC-N73-032,L2,s03f10,6631,Car,17.87,0,,,,1,camera confirmation pending
-QC-N73-033,L2,s03f10,6632,Cyclist,49.17,0,,,,1,camera confirmation pending
-QC-N73-034,L2,s03f10,6635,Cyclist,32.92,0,,,,1,camera confirmation pending
-QC-N73-035,L2,s03f10,6636,Pedestrian,32.18,0,,,,1,camera confirmation pending
-QC-N73-036,L2,s03f23,6637,Car,37.14,0,,,,1,camera confirmation pending
-QC-N73-037,L2,s03f23,6638,Car,11.89,0,,,,1,camera confirmation pending
-QC-N73-038,L2,s03f23,6639,Car,38.96,0,,,,1,camera confirmation pending
-QC-N73-039,L2,s03f23,6640,Car,21.24,0,,,,1,camera confirmation pending
-QC-N73-040,L2,s03f23,6641,Car,32.37,0,,,,1,camera confirmation pending
-QC-N73-041,L3,s05f05,5336,Car,17.29,0,,,,1,camera confirmation pending
-QC-N73-042,L3,s05f05,5337,Car,15.45,0,,,,1,camera confirmation pending
-QC-N73-043,L3,s05f05,5338,Car,10.00,0,,,,1,camera confirmation pending
-QC-N73-044,L3,s05f05,5339,Car,19.20,0,,,,1,camera confirmation pending
-QC-N73-045,L3,s05f05,5340,Car,23.95,0,,,,1,camera confirmation pending
-QC-N73-046,L3,s05f05,5341,Car,2.90,0,,,,1,camera confirmation pending
-QC-N73-047,L3,s05f05,5342,Car,4.63,0,,,,1,camera confirmation pending
-QC-N73-048,L3,s05f05,5343,Car,44.29,0,,,,1,camera confirmation pending
-QC-N73-049,L3,s05f05,5344,Car,14.24,0,,,,1,camera confirmation pending
-QC-N73-050,L3,s05f05,5345,Car,22.30,0,,,,1,camera confirmation pending
-QC-N73-051,L3,s05f05,5346,Car,9.42,0,,,,1,camera confirmation pending
-QC-N73-052,L3,s05f05,5347,Cyclist,32.62,0,,,,1,camera confirmation pending
-QC-N73-053,L3,s05f05,5348,Car,44.40,0,,,,1,camera confirmation pending
-QC-N73-054,L3,s05f05,5349,Car,34.21,0,,,,1,camera confirmation pending
-QC-N73-055,L3,s05f05,5350,Car,48.68,0,,,,1,camera confirmation pending
-QC-N73-056,L3,s05f05,5351,Cyclist,30.91,0,,,,1,camera confirmation pending
-QC-N73-057,L3,s05f05,5352,Cyclist,25.97,0,,,,1,camera confirmation pending
-QC-N73-058,L3,s05f05,5353,Cyclist,20.21,0,,,,1,camera confirmation pending
-QC-N73-059,L3,s05f05,5354,Cyclist,22.65,0,,,,1,camera confirmation pending
-QC-N73-060,L3,s05f05,5355,Car,39.28,0,,,,1,camera confirmation pending
+QC-N73-001,L1,s01f11,3902,Car,5.31,0,E1,nang,R-N73-03,0,"cam01/cam06. Đầu hộp ở phía đèn hậu. Xác định mũi xe ở phía đối diện trong hai góc chiếu. Yaw lưu 1,569 rad, trục theo đầu xe khoảng 4,711 rad. 1957 điểm LiDAR trong hộp."
+QC-N73-002,L1,s01f11,3908,Car,15.11,0,E8,nhe,R-N73-01,0,"cam06/cam01. Bụi đỏ che phần dưới thân xe ở cả hai góc, vượt 20%. Snapshot đặt occluded=0. 186 điểm LiDAR trong hộp."
+QC-N73-003,L1,s01f11,4108,Bus,33.97,1,,,,0,cam03/cam01. Phần thân và đuôi bus khớp khung chiếu. Dải điểm thân nằm trong dấu chân hộp. 386 điểm LiDAR trong hộp. |Δz đáy| 0.09 m (ước lượng).
+QC-N73-004,L1,s01f37,3935,Car,35.81,1,,,,0,cam03/cam01. Hộp bám đuôi sedan trắng. Cụm điểm ổn định và đáy gần nền. 105 điểm LiDAR trong hộp. |Δz đáy| 0.03 m (ước lượng).
+QC-N73-005,L1,s01f37,3941,Cyclist,39.19,,,,,1,cam03/cam01. Thân cây che đè lên vùng người ở xa. Chưa rõ có người đang lái xe hai bánh. 19 điểm LiDAR trong hộp.
+QC-N73-006,L1,s01f37,3968,Cyclist,20.14,,,,,1,cam09/cam08. Nhiều xe hai bánh sát nhau ở lề và bị bụi che phần bánh. Chưa tách được người lái tương ứng với cụm điểm. 85 điểm LiDAR trong hộp.
+QC-N73-007,L1,s01f56,3975,Car,4.30,1,,,,0,"cam05/cam09. Khớp mui, lưới tản nhiệt và bánh xe sedan bạc. Đầu hộp hướng về mũi xe. 2524 điểm LiDAR trong hộp. |Δz đáy| 0.04 m (ước lượng)."
+QC-N73-008,L1,s01f56,3976,Car,8.43,1,,,,0,"cam03/cam01. Khớp đuôi sedan trắng, dải điểm thân và chân bánh. 848 điểm LiDAR trong hộp. |Δz đáy| 0.05 m (ước lượng)."
+QC-N73-009,L1,s01f56,3978,Car,11.46,,,,,1,cam01/cam06. Xe trắng gần hơn che một phần xe tối màu. Chưa đo được phần che so với ngưỡng thuộc tính. 546 điểm LiDAR trong hộp.
+QC-N73-010,L1,s01f56,4113,Pedestrian,13.47,1,,,,0,"cam07/cam01. Người đứng cạnh xe hai bánh, thấy thân người trong hộp hẹp. Phù hợp Pedestrian. 32 điểm LiDAR trong hộp. |Δz đáy| 0.02 m (ước lượng)."
+QC-N73-011,L1,s02f02,4015,Car,15.03,1,,,,0,cam03/cam01. Sedan đen nằm trong hình chiếu. Đáy và dải điểm đuôi xe tương ứng. 464 điểm LiDAR trong hộp. |Δz đáy| 0.12 m (ước lượng).
+QC-N73-012,L1,s02f02,4019,Car,17.56,0,E6,chinh,R-N73-02,0,cam03/cam01. Tâm và mặt bên hộp rơi vào dải cây trái xe đỏ. Xe đỏ có hộp riêng #4014. 159 điểm LiDAR trong hộp.
+QC-N73-013,L1,s02f02,4037,Car,31.58,0,E6,chinh,R-N73-02,0,"cam09/cam05. Tâm hộp rơi vào mặt đường có vạch sơn, sát bên xe trắng #4017 đã có hộp. Điểm trong hộp tập trung gần nền. 12 điểm LiDAR trong hộp."
+QC-N73-014,L1,s02f33,4041,Car,6.60,0,E8,nhe,R-N73-01,0,"cam06/cam01. Rào chắn che rõ phần dưới và bánh xe ở hai góc, vượt 20%. Snapshot đặt occluded=0. 1485 điểm LiDAR trong hộp."
+QC-N73-015,L1,s02f33,4044,Car,31.81,1,,,,0,"cam03/cam01. Dải điểm và hai hình chiếu bám xe xanh đậm, với lưới tản nhiệt nhìn rõ. 78 điểm LiDAR trong hộp. |Δz đáy| 0.27 m (ước lượng)."
+QC-N73-016,L1,s02f33,4048,Car,24.03,1,,,,0,cam03/cam01. Dải điểm bám đuôi sedan đen và mép đáy phù hợp vệt bánh. 191 điểm LiDAR trong hộp. |Δz đáy| 0.16 m (ước lượng).
+QC-N73-017,L1,s02f33,4056,Car,40.64,,,,,1,cam03/cam01. Xe tối gần hơn che phần lớn vùng hộp. Chưa xác nhận xe ở phía sau và hướng đầu. 27 điểm LiDAR trong hộp.
+QC-N73-018,L1,s02f43,4077,Car,8.58,0,E6,chinh,R-N73-02,0,cam07/cam01. Hai góc chiếu đặt khung đúng trên bồn hoa dải phân cách. Điểm phản hồi từ bồn và cây. 903 điểm LiDAR trong hộp.
+QC-N73-019,L1,s02f43,4106,Car,39.60,1,,,,0,cam09/cam05. Khớp mặt trước sedan trắng trong hai camera phía sau xe cảm biến. Dải điểm tập trung ở mặt trước. 71 điểm LiDAR trong hộp. |Δz đáy| 0.05 m (ước lượng).
+QC-N73-020,L1,s02f43,4117,Car,39.14,0,E8,nhe,R-N73-01,0,cam03/cam01. Xe trắng bên phải che phần đáng kể phía sau của xe đen ở cả hai góc. Snapshot đặt occluded=0. 37 điểm LiDAR trong hộp.
+QC-N73-021,L2,s03f10,6619,Car,3.68,1,,,,0,"cam05/cam06. Khớp mũi, thân và cụm điểm sedan trắng ở làn kế bên. 2238 điểm LiDAR trong hộp. |Δz đáy| 0.14 m (ước lượng)."
+QC-N73-022,L2,s03f10,6631,Car,17.87,0,E4,chinh,R-N73-05,0,cam03/cam01. Hai góc thấy xe chở hàng có thùng sau và khung lồng kim loại. Nhãn hiện là Car. Chuyển kiểm lớp Truck. 268 điểm LiDAR trong hộp.
+QC-N73-023,L2,s03f10,6635,Cyclist,32.92,0,E6,chinh,R-N73-02,0,"cam09/cam08. Hai góc chỉ thấy cấu kiện đứng của hàng rào và cây, không có người hoặc xe tại khung chiếu. 21 điểm LiDAR trong hộp."
+QC-N73-024,L2,s03f23,6639,Car,38.96,1,,,,0,cam09/cam05. Khung chiếu bao đuôi và thân xe tối màu. Dải điểm cùng vị trí xe. 88 điểm LiDAR trong hộp. |Δz đáy| 0.00 m (ước lượng).
+QC-N73-025,L2,s03f23,6649,Car,39.00,,,,,1,"cam05/cam09. Chỉ còn 5 điểm và hình chiếu lẫn mép rào, hàng cây. Chưa xác nhận vật thể phía sau. 5 điểm LiDAR trong hộp."
+QC-N73-026,L2,s03f23,6651,Pedestrian,36.00,,,,,1,"cam06/cam05. Hình chiếu tối dưới tán cây, thân người chưa phân biệt được. Thiếu ước lượng nền ổn định. 9 điểm LiDAR trong hộp."
+QC-N73-027,L2,s03f23,6663,Pedestrian,37.01,,,,,1,"cam05/cam06. Góc cam06 chồng lên thân ô tô, cam05 có vùng tối sát lề. Chưa xác nhận một người riêng. 58 điểm LiDAR trong hộp."
+QC-N73-028,L2,s03f32,6669,Car,6.40,1,,,,0,"cam01/cam07. Hai góc khớp thân và đuôi SUV trắng, với điểm LiDAR dày theo thân. 2096 điểm LiDAR trong hộp. |Δz đáy| 0.19 m (ước lượng)."
+QC-N73-029,L2,s03f32,6681,Pedestrian,41.80,,,,,1,"cam06/cam01. Hộp nhỏ trên nền cây đỏ, hai hướng ảnh chưa thấy rõ người ở vị trí đó. 11 điểm LiDAR trong hộp."
+QC-N73-030,L2,s03f32,6692,Car,38.58,,,,,1,cam07. Cam07 chỉ thấy một phần giống mái xe sau cây. Chưa xác minh hướng và phần bị che. 19 điểm LiDAR trong hộp.
+QC-N73-031,L2,s03f32,6693,Cyclist,17.67,0,E6,chinh,R-N73-02,0,"cam07. Cam07 thấy cỏ và mép dải cây tại toàn bộ khung. Cụm điểm bám mặt dốc, không có thân người hay xe. 120 điểm LiDAR trong hộp."
+QC-N73-032,L2,s03f32,6701,Cyclist,19.92,0,E6,chinh,R-N73-02,0,cam01/cam07. Khung Cyclist chiếu lên hông và đuôi SUV trắng đã có hộp #6669. Không thấy người hay xe hai bánh riêng. 56 điểm LiDAR trong hộp.
+QC-N73-033,L2,s03f32,6709,Cyclist,32.12,0,E6,chinh,R-N73-02,0,cam05/cam06. Cả hai góc và ảnh quét rộng chỉ thấy bụi cây trên dải phân cách tại khung. 32 điểm LiDAR trong hộp.
+QC-N73-034,L2,s04f26,6722,Car,28.25,1,,,,0,cam09/cam08. Khung bám mũi ô tô sẫm màu. Xe hai bánh xuất hiện cạnh mép ngoài hộp. 167 điểm LiDAR trong hộp. |Δz đáy| 0.02 m (ước lượng).
+QC-N73-035,L2,s04f26,6723,Car,47.37,,,,,1,"cam09/cam05. Ô tô xa, cam05 có lan can che, chưa đủ góc để xác nhận hướng đầu và phần che. 61 điểm LiDAR trong hộp."
+QC-N73-036,L2,s04f50,6737,Car,28.93,1,,,,0,"cam09/cam08. Khớp mũi xe sẫm, cụm điểm thân và dải điểm nền ở làn đối diện. 150 điểm LiDAR trong hộp. |Δz đáy| 0.18 m (ước lượng)."
+QC-N73-037,L2,s04f50,6740,Car,31.23,1,,,,0,cam09/cam05. Hai camera thấy cùng mặt trước ô tô trong hộp. Cụm điểm ổn định. 115 điểm LiDAR trong hộp. |Δz đáy| 0.10 m (ước lượng).
+QC-N73-038,L2,s04f50,6742,Cyclist,21.87,1,,,,0,"cam03/cam01. Người đang điều khiển xe hai bánh. Khung bao người và xe, cụm điểm phù hợp. 107 điểm LiDAR trong hộp. |Δz đáy| 0.06 m (ước lượng)."
+QC-N73-039,L2,s04f50,6750,Pedestrian,23.07,,,,,1,"cam05/cam09. Người mặc áo sáng nằm sát ngoài khung chiếu cam09, có rào che. Chưa tách được nguồn điểm để phân xử sai tâm hoặc hộp ma. 24 điểm LiDAR trong hộp."
+QC-N73-040,L2,s04f56,6771,Car,29.30,,,,,1,cam09/cam05. Khung chồng lên sườn xe đỏ #6755 và thanh chắn. Chưa xác minh một xe riêng từ 24 điểm. 24 điểm LiDAR trong hộp.
+QC-N73-041,L3,s05f05,5356,Cyclist,29.20,0,E6,chinh,R-N73-02,0,cam09/cam05. Ảnh toàn góc cho thấy khung rơi vào mép dải cây cạnh xe tải xanh. Không có người hay xe hai bánh tại tâm. 40 điểm LiDAR trong hộp.
+QC-N73-042,L3,s05f05,5357,Car,10.10,,,,,1,cam07/cam08. Cam07 và cam08 chồng lên minivan trắng ở gần hơn (#5341). Chưa xác minh cụm điểm phía sau. 890 điểm LiDAR trong hộp.
+QC-N73-043,L3,s05f09,5369,Car,6.84,1,,,,0,cam08/cam09. Hai góc khớp đầu và hông MPV trắng. Đầu hộp chỉ về lưới tản nhiệt. 2154 điểm LiDAR trong hộp. |Δz đáy| 0.00 m (ước lượng).
+QC-N73-044,L3,s05f09,5372,Car,12.19,1,,,,0,"cam06/cam05. Hai góc ngang bám thân sedan đen, độ dài và đầu hộp tương ứng với mũi. 1203 điểm LiDAR trong hộp. |Δz đáy| 0.06 m (ước lượng)."
+QC-N73-045,L3,s05f09,5374,Car,31.35,1,,,,0,"cam09/cam05. Hộp bám hông và đuôi van sáng màu, cùng cụm điểm thân xe. 173 điểm LiDAR trong hộp. |Δz đáy| 0.16 m (ước lượng)."
+QC-N73-046,L3,s05f09,5385,Cyclist,32.80,,,,,1,"cam05. Cam05 là góc duy nhất, vật xa và tối. Chưa xác nhận người đang ngồi trên xe. 35 điểm LiDAR trong hộp."
+QC-N73-047,L3,s05f17,5436,Car,33.75,0,E6,chinh,R-N73-02,0,"cam03/cam01. Cam03 và cam01 chiếu vào hàng cây và mép đường trống, không có ô tô. 25 điểm LiDAR trong hộp."
+QC-N73-048,L3,s05f17,5444,Pedestrian,38.04,,,,,1,cam05. Chỉ cam05 có hình chiếu tối. Chưa phân biệt người với vật ven đường. 16 điểm LiDAR trong hộp.
+QC-N73-049,L3,s05f25,5449,Car,39.49,1,,,,0,cam09/cam05. Hai góc khớp thân xe tối màu chạy song song. Cụm điểm bám mặt xe. 96 điểm LiDAR trong hộp. |Δz đáy| 0.01 m (ước lượng).
+QC-N73-050,L3,s05f25,5451,Car,32.21,1,,,,0,cam03/cam01. Mũi và thân xe trắng khớp hộp. Dấu đầu cùng phía lưới tản nhiệt. 140 điểm LiDAR trong hộp. |Δz đáy| 0.07 m (ước lượng).
+QC-N73-051,L3,s05f25,5457,Car,35.99,,,,,1,cam03/cam01. Hai ô tô tối màu chồng nhau theo hướng chiếu. Chưa rõ mặt gần thuộc hộp nào. 34 điểm LiDAR trong hộp.
+QC-N73-052,L3,s05f25,5458,Cyclist,35.82,,,,,1,"cam06. Cam06 xa, vùng người và xe hai bánh bị chồng với xe ở gần hơn, chưa đủ bằng chứng chốt lớp. 47 điểm LiDAR trong hộp."
+QC-N73-053,L3,s05f25,5464,Cyclist,35.73,,,,,1,cam05/cam06. Khung Cyclist chiếu vào thân xe tối ở phía trước. Góc còn lại chưa xác minh được vật riêng phía sau. 115 điểm LiDAR trong hộp.
+QC-N73-054,L3,s05f48,5482,Cyclist,22.43,0,E6,chinh,R-N73-02,0,cam06. Cam06 cho thấy tâm khung nằm trên hàng rào và bồn cây đỏ. Cụm điểm có dạng mảng rào. 155 điểm LiDAR trong hộp.
+QC-N73-055,L3,s05f48,5483,Cyclist,19.46,0,E6,chinh,R-N73-02,0,"cam06/cam05. Hai góc thấy hàng cây và vạch nền xuyên suốt vùng hộp, không có người lái xe. 248 điểm LiDAR trong hộp."
+QC-N73-056,L3,s05f48,5484,Cyclist,20.41,0,E6,chinh,R-N73-02,0,cam05/cam06. Hai góc thấy hàng cây và tấm biển tròn. Điểm LiDAR bám mảng cố định. 243 điểm LiDAR trong hộp.
+QC-N73-057,L3,s05f48,5493,Car,8.45,0,E6,chinh,R-N73-02,0,cam09/cam05. Khung chiếu bao bồn cây và vỉa hè ở cả hai góc. Cụm điểm dày thuộc dải cây. 785 điểm LiDAR trong hộp.
+QC-N73-058,L3,s05f48,5497,Car,40.98,0,E6,chinh,R-N73-02,0,cam05/cam09. Hai góc chiếu rơi vào dải cây và thân cây. Cụm điểm XY tạo một dải mỏng dọc hàng cây. 135 điểm LiDAR trong hộp.
+QC-N73-059,L3,s05f48,5503,Car,34.75,0,E6,chinh,R-N73-02,0,"cam03/cam01. Tâm chiếu trên lề đường và hàng cây, hai góc không có xe ở vị trí đó. 18 điểm LiDAR trong hộp."
+QC-N73-060,L3,s05f48,5510,Car,35.86,0,E6,chinh,R-N73-02,0,"cam05/cam09. Hai góc thấy cột, hàng rào và bụi đỏ ở tâm. Không có xe tại vùng chiếu. 6 điểm LiDAR trong hộp."

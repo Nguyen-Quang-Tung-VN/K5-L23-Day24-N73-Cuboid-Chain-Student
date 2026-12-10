@@ -1,10 +1,10 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
-2,L1,s01f11,3910,Car,Tung,Thai,2,E7,medium,1,T,R_CENTER; evidence in snapshot and Data-VF,1
-2,L1,s02f33,4053,Car,Tung,Thai,2,E7,medium,1,T,R_CENTER; evidence in snapshot and Data-VF,1
-2,L1,s02f33,4053,Car,Tung,Thai,2,E1,medium,1,T,R_YAW_AXIS; evidence in snapshot and Data-VF,1
-2,L1,s01f11,3910,Car,Tung,Hoc,3,E7,medium,1,K1,R_CENTER; evidence in snapshot and Data-VF,1
-2,L2,s03f10,6631,Car,Hoc,Tung,2,E7,medium,1,T,R_CENTER; evidence in snapshot and Data-VF,1
-2,L2,s03f23,6656,Car,Hoc,Tung,2,E7,medium,1,T,R_CENTER; evidence in snapshot and Data-VF,1
-2,L2,s03f32,6690,Car,Hoc,Tung,2,E7,medium,1,T,R_CENTER; evidence in snapshot and Data-VF,1
-2,L2,s03f32,6704,Car,Hoc,Tung,2,E7,medium,1,T,R_CENTER; evidence in snapshot and Data-VF,1
-2,L2,s04f50,6749,Car,Hoc,Tung,2,E7,medium,1,T,R_CENTER; evidence in snapshot and Data-VF,1
+2,L1,s01f11,3910,Car,Tung,Thai,2,E7,chinh,co,T,R_CENTER; evidence in snapshot and Data-VF,co
+2,L1,s02f33,4053,Car,Tung,Thai,2,E7,chinh,co,T,R_CENTER; evidence in snapshot and Data-VF,co
+2,L1,s02f33,4053,Car,Tung,Thai,2,E1,chinh,co,T,R_YAW_AXIS; evidence in snapshot and Data-VF,co
+2,L1,s01f11,3910,Car,Tung,Hoc,3,E7,chinh,co,K1,R_CENTER; evidence in snapshot and Data-VF,co
+2,L2,s03f10,6631,Car,Hoc,Tung,2,E7,chinh,co,T,R_CENTER; evidence in snapshot and Data-VF,co
+2,L2,s03f23,6656,Car,Hoc,Tung,2,E7,chinh,co,T,R_CENTER; evidence in snapshot and Data-VF,co
+2,L2,s03f32,6690,Car,Hoc,Tung,2,E7,chinh,co,T,R_CENTER; evidence in snapshot and Data-VF,co
+2,L2,s03f32,6704,Car,Hoc,Tung,2,E7,chinh,co,T,R_CENTER; evidence in snapshot and Data-VF,co
+2,L2,s04f50,6749,Car,Hoc,Tung,2,E7,chinh,co,T,R_CENTER; evidence in snapshot and Data-VF,co

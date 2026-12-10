@@ -103,6 +103,20 @@ def rule_yaw_axis(box, ctx):
     return ["E1"] if deviation > math.radians(30) else []
 
 
+def rule_ground_only(box, ctx):
+    """Flag a possible E6 when the cuboid contains almost exclusively road returns."""
+    if box["occluded"]:
+        return []
+    ground = ctx.ground_z(box)
+    if ground is None:
+        return []
+    points = ctx.points_in_box(box)
+    if len(points) < 8:
+        return []
+    near_ground = np.abs(points[:, 2] - ground) <= 0.15
+    return ["E6"] if near_ground.mean() >= 0.95 else []
+
+
 def load_snapshot(path):
     boxes = {}
     seen = set()

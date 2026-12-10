@@ -1,7 +1,9 @@
 lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
-L1,s01f11,E5-L1-1-PENDING,cho_phan_xu,,,E5,pending,R-N73-02,Camera confirmation pending,Thai,Coach,Frame scan recorded; E5 awaiting camera confirmation
-L1,s01f37,E5-L1-2-PENDING,cho_phan_xu,,,E5,pending,R-N73-02,Camera confirmation pending,Thai,Coach,Frame scan recorded; E5 awaiting camera confirmation
-L2,s03f10,E5-L2-1-PENDING,cho_phan_xu,,,E5,pending,R-N73-02,Camera confirmation pending,Thai,Coach,Frame scan recorded; E5 awaiting camera confirmation
-L2,s03f23,E5-L2-2-PENDING,cho_phan_xu,,,E5,pending,R-N73-02,Camera confirmation pending,Thai,Coach,Frame scan recorded; E5 awaiting camera confirmation
-L3,s05f05,E5-L3-1-PENDING,cho_phan_xu,,,E5,pending,R-N73-02,Camera confirmation pending,Thai,Coach,Frame scan recorded; E5 awaiting camera confirmation
-L3,s05f09,E5-L3-2-PENDING,cho_phan_xu,,,E5,pending,R-N73-02,Camera confirmation pending,Thai,Coach,Frame scan recorded; E5 awaiting camera confirmation
+L1,s01f37,,khong_phat_hien,,,,,,Quét 7 góc và LiDAR. Xe gần đã có khung. Dải xe ở giao lộ ngoài hộp #3935 có cụm gần nhất khoảng 54 m ở cam03.,Hoc,,Xe hai bánh dựng ở lề không có người điều khiển. Không xác minh thêm E5 trong phạm vi.
+L1,s02f02,,khong_phat_hien,,,,,,"Quét 7 góc và LiDAR quanh bus, vạch dừng và lối đi bộ. Vật màu xanh cạnh rào ở cam07 là biển dạng trái tim.",Hoc,,Các hộp ma #4019 và #4037 ghi ở nhật ký cuboid.
+L2,s03f32,E5-N73-01,xac_nhan,Bus,30.47,E5,chinh,R-N73-02,"Cam09 và cam08 thấy bus đỏ ở điểm dừng. 98 điểm chiếu vào mặt trước trong dải 30–32 m, cụm giữa x≈−7,02 và y≈29,65 m. Tâm bus xa hơn mặt trước. Không có hộp K2 tại cụm này, tâm hộp gần nhất cách khoảng 35 m.",Hoc,Hoc,Khoảng cách ghi tới cụm mặt trước. Thêm Bus và xác nhận lại kích thước.
+L2,s03f32,E5-N73-P1,cho_phan_xu,Pedestrian,,E5,,R-N73-02,"Cam07 thấy dáng người ở chân cột, sát khung Car #6704 theo ảnh. Có các cụm chiếu ở nhiều độ sâu.",Hoc,,Tách điểm người với bụi cây và xác định có trùng khung hiện hữu trong 3D.
+L2,s04f56,E5-N73-P2,cho_phan_xu,Car,,E5,,R-N73-02,Cam03/cam01 thấy xe tối ở làn đối diện. LiDAR chiếu vào mặt xe quá thưa để chốt độ sâu.,Hoc,,Đối chiếu thêm góc và mặt đường để xác nhận khoảng cách và vị trí.
+L2,s04f56,E5-N73-P3,cho_phan_xu,Car,,E5,,R-N73-02,"Cam03 thấy sedan trắng ở xa. Cụm chiếu lên phần đuôi cách khoảng 49 m, tâm xe có thể vượt 50 m.",Hoc,,Xác nhận tâm 3D trước khi tính vào lô.
+L3,s05f05,E5-N73-P4,cho_phan_xu,,,E5,,R-N73-02,"Cam01 thấy vật xanh gần vạch qua đường. Có cụm điểm 16–18 m, chưa phân biệt rõ người điều khiển xe hai bánh với vật cố định ở bồn cây.",Hoc,,"Phân xử lớp. Xe tải xanh ở cam09 đã có hộp #5360 gán Car, cần rà E4 riêng."
+L3,s05f48,E5-N73-02,xac_nhan,Car,4.61,E5,nang,R-N73-02,"Van xanh dài khoảng 5,18 m thấy rõ ở cam01/cam07/cam08. Khối tham chiếu tại (−4,18 và −1,95) m chứa 8.834 điểm LiDAR. Tâm hộp K2 gần nhất #5492 cách vị trí này 4,27 m và nằm ở phía khác.",Hoc,Hoc,"Thêm cuboid cho van, căn theo sườn và hai bánh. Gán Car theo quy tắc van ngắn."

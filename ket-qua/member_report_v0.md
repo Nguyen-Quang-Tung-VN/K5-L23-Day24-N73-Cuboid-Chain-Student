@@ -1,10 +1,36 @@
-# Báo cáo vòng 1 · Nhóm N73, lớp L23
+# Báo cáo vòng 1 · L23_N73
 
-**Trạng thái.** Đã lưu lượt tác giả L2. Hai bảng audit của nhóm và chỉ số vòng 1 sẽ được điền sau khi nhận snapshot và nhật ký K1/K2. Các số bên dưới mô tả lượt tác giả L2 của Hoc.
+[Audit vòng 1](audit_log_r1.csv) có 368 dòng. Có 59 dòng ở lượt K2, đều được nhật ký gắn nguồn K1. Các bảng dưới đây tổng hợp theo nguồn đã ghi.
+
+## Mã lỗi theo tác giả ở vòng 1
+
+| Tác giả | E1 | E2 | E3 | E4 | E5 | E6 | E7 | E8 | Tổng |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Tung | 1 | 15 | 2 | 0 | 0 | 0 | 49 | 0 | 67 |
+| Hoc | 1 | 24 | 4 | 0 | 0 | 3 | 79 | 0 | 111 |
+| Thai | 0 | 1 | 0 | 0 | 0 | 5 | 125 | 0 | 131 |
+
+## Phát hiện ở K2 theo phần đã qua K1
+
+| Vai K1 | Phần | Dòng ghi T/PL còn tồn sau K1 | Dòng ghi nguồn K1 |
+| --- | --- | ---: | ---: |
+| Hoc | L1 | 0 | 9 |
+| Thai | L2 | 0 | 20 |
+| Tung | L3 | 0 | 30 |
+
+Số 0 ở cột T/PL phản ánh cách quy nguồn của nhật ký còn lưu. Ca của cùng một hộp qua nhiều lượt có thể lặp. Cần đối chiếu các lượt cùng hộp với bảng Coach để đo bắt thật, bỏ lọt và gây thêm.
+
+| Phần việc | Điểm cần kiểm | Hành động vòng 2 | Chỉ số |
+| --- | --- | --- | --- |
+| L1 (Tùng) | 49/67 dòng nguồn T là E7 | Mở camera và xem cụm điểm trước khi dời tâm | Số cờ R_CENTER trên 10 hộp sau K2 |
+| L2 (Học) | 79/111 dòng nguồn T là E7 và 3 dòng là E6 | Rà vùng che khuất để căn tâm, đối chiếu camera cho cờ E6 | R_CENTER sau K2 và E6 lượt K1 trên 10 hộp T |
+| L3 (Thái) | 125/131 dòng nguồn T là E7 | Đo lại tâm ở hai góc khi cụm điểm lệch quá 0,30 m | Số cờ R_CENTER trên 10 hộp sau K2 |
+
+E7 xuất hiện ở 300 dòng audit của nhóm. `ĐX-THAI-01` làm rõ ngưỡng cờ tâm trong [phiếu đề xuất](cr_form.csv). `ĐX-HOC-01` và `ĐX-N73-02` bổ sung bằng chứng về nghi hộp ma và trục kích thước Bus.
 
 ## Phần việc và lịch kiểm của Hoc
 
-| Vòng | Tác giả | K1 | K2 |
+| Vòng | Học làm T | Học làm K1 | Học làm K2 |
 | --- | --- | --- | --- |
 | 1 | L2 | L1 trên máy Tung | L3 trên máy Thai |
 | 2 | L2 | L3 trên máy Thai | L1 trên máy Tung |
@@ -38,13 +64,13 @@ Bản sau lượt T còn 32 cờ để xem lại, gồm 24 cờ đáy, 4 cờ k�
 
 `rule_yaw_axis` gắn cờ E1 cho Car, Truck hoặc Bus với thuộc tính `occluded=0` khi trục chính XY lệch yaw quá 30°. Luật dùng tối thiểu 30 điểm cách đáy ít nhất 0,20 m và yêu cầu phương sai theo trục chính ít nhất gấp ba phương sai theo trục còn lại. Xác nhận đầu và đuôi bằng camera, như ca #6727.
 
-Đã thử 8 tình huống tự tạo, gồm trục khớp, lệch 50°, quay 180°, thưa điểm, bị che, cụm điểm không có trục rõ và lớp ngoài phạm vi luật. Chạy trên L2 ghi 4 cờ `R_YAW_AXIS` ở r0 và 1 cờ sau lượt T. Chẳng hạn `s03f32` #6675 có 92 điểm và bị gắn E1, trong khi cam03 cho thấy một bụi cây tại tâm hộp. Ca này được xử lý là E6. Precision và recall cần snapshot T/K1 cùng nhật ký kiểm của đúng lượt để tính.
+Đã thử 8 tình huống tự tạo, gồm trục khớp, lệch 50°, quay 180°, thưa điểm, bị che, cụm điểm không có trục rõ và lớp ngoài phạm vi luật. Chạy trên L2 ghi 4 cờ `R_YAW_AXIS` ở r0 và 1 cờ sau lượt T trong lần kiểm ban đầu. Chẳng hạn `s03f32` #6675 có 92 điểm và bị gắn E1, trong khi cam03 cho thấy một bụi cây tại tâm hộp. Ca này được xử lý là E6. Precision và recall cần snapshot T/K1 cùng nhật ký kiểm của đúng lượt để tính.
 
 ## Đề xuất và mục tiêu vòng 2 của Hoc
 
 Đề xuất `ĐX-HOC-01` làm rõ cách xử lý cờ `R_PTS` với hai ca có cùng 1 điểm trong hộp nhưng bằng chứng camera khác nhau. Xem [phiếu đề xuất](cr_form.csv).
 
-Điểm cần cải thiện của Hoc là rà hộp ma trước khi bàn giao. Trước vòng 2, xác định số nền bằng số E6 được K1 xác nhận trên snapshot `T` của L2 trên mỗi 10 hộp. Thao tác cải thiện là quét lại dải phân cách, hàng rào và vùng gần xe mang cảm biến rồi kiểm cờ thưa điểm bằng camera trước khi lưu. Nếu số nền lớn hơn 0, mục tiêu đề xuất là giảm ít nhất 50% theo cùng cách tính ở vòng 2. Chốt chỉ số và giá trị mục tiêu sau khi có audit vòng 1.
+Điểm cần cải thiện của Hoc là rà hộp ma trước khi bàn giao. Trước vòng 2, xác định số nền bằng số E6 được K1 xác nhận trên snapshot `T` của L2 trên mỗi 10 hộp. Thao tác cải thiện là quét lại dải phân cách, hàng rào và vùng gần xe mang cảm biến rồi kiểm cờ thưa điểm bằng camera trước khi lưu. Nếu số nền lớn hơn 0, mục tiêu đề xuất là giảm ít nhất 50% theo cùng cách tính ở vòng 2. Báo cáo v1 ghi lại số nền và kết quả theo cùng cơ sở.
 
 ## Phần việc của Thai
 
@@ -56,6 +82,5 @@ Thai giữ vai tác giả L3, nghiệm thu QC 5 và trình bày. L3 gồm
 - Chạy PointPillars cho 6 frame, nạp 188 hộp r0 và xuất snapshot.
 - Đóng góp `R_CENTER` để gắn E7 khi tâm hộp cách trọng tâm điểm trong hộp
   quá 0,30 m.
-- Dùng 161 dòng audit L3 để đo script; recall và precision tối thiểu đều 1,000
-  trên phạm vi audit có thể đối chiếu.
+- Có 161 dòng audit của L3. Xem kết quả chạy lại và phạm vi so sánh trong [báo cáo script](script_report.md).
 - Chốt snapshot K2 của L3 với 179 hộp và 0 cờ checks.

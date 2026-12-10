@@ -9,10 +9,10 @@
   ],
   "audit_so_duoc": 9,
   "audit_ngoai_mau": {},
-  "co": 9,
+  "co": 11,
   "khop": 9,
   "recall": 1.0,
-  "precision_toi_thieu": 1.0,
+  "precision_toi_thieu": 0.818,
   "theo_ma_loi": {
     "E1": {
       "audit": 1,
@@ -20,6 +20,13 @@
       "khop": 1,
       "recall": 1.0,
       "precision_toi_thieu": 1.0
+    },
+    "E6": {
+      "audit": 0,
+      "co": 2,
+      "khop": 0,
+      "recall": null,
+      "precision_toi_thieu": 0.0
     },
     "E7": {
       "audit": 8,
@@ -34,6 +41,11 @@
       "co": 8,
       "khop": 8,
       "precision_toi_thieu": 1.0
+    },
+    "R_GROUND_ONLY": {
+      "co": 2,
+      "khop": 0,
+      "precision_toi_thieu": 0.0
     },
     "R_YAW_AXIS": {
       "co": 1,

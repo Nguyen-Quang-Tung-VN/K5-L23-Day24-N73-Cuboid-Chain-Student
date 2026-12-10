@@ -1,16 +1,13 @@
-# Báo cáo Gold · N73 / L23
+# Báo cáo Gold · L23_N73
 
-**Trạng thái:** Chờ Coach công bố Gold.
+**Chờ bảng kết quả cuboid do Coach công bố.** Phạm vi đối chiếu là bộ snapshot K2 vòng 2 đã khóa ở commit `9bbeafbfbde30a99699be3d81029b5516c6dace0` và dùng trong [QC5](decision.md).
 
-Các số dưới đây chưa được Coach xác nhận. Không được diễn giải là 0 điểm hoặc
-không có lỗi.
+Tài liệu tham chiếu hiện có chứa nhãn hộp 2D. Đối chiếu Day 24 cần bảng trên đúng 18 frame VF, gồm ghép cặp theo BEV-IoU, yaw, đáy và ba chiều kích thước.
 
-| Chỉ tiêu | Kết quả |
+| Chỉ tiêu từ Coach | Kết quả |
 | --- | --- |
-| F1 theo lớp | Chờ Gold |
-| Ca ngược đầu | Chờ Gold |
-| Sai đáy trung bình | Chờ Gold |
-| Sai kích thước trung bình | Chờ Gold |
-
-Khi Coach công bố, ghi đúng số từ bảng Coach chiếu và đối chiếu với bộ snapshot
-v1 đã khóa.
+| F1 theo lớp Car, Truck, Bus, Cyclist, Pedestrian | Chờ công bố |
+| F1 trọng số theo số cuboid Gold của từng lớp | Chờ công bố |
+| Ngược đầu, sai đáy trung bình, sai kích thước trung bình | Chờ công bố |
+| Bắt thật, gây thêm, bỏ lọt giữa các lượt | Chờ công bố |
+| Ca giữ nguyên qua các lượt và sai khi đối chiếu Gold | Chờ công bố |

@@ -1,47 +1,44 @@
-# Báo cáo script · N73 / L23
+# Báo cáo script · L23_N73
 
-## Phạm vi
+`checks.py` có 6 luật. Ba luật khởi đầu là `R_DAY`, `R_SIZE` và `R_PTS`. Nhóm bổ sung `R_YAW_AXIS` (Học), `R_CENTER` (Thái) và `R_GROUND_ONLY` (Học chốt khi hoàn thiện).
 
-- L1: `s01f11`, `s01f37`, `s01f56`, `s02f02`, `s02f33`, `s02f43`.
-- L2: `s03f10`, `s03f23`, `s03f32`, `s04f26`, `s04f50`, `s04f56`.
-- L3: `s05f05`, `s05f09`, `s05f16`, `s05f17`, `s05f25`, `s05f48`.
+## Đối chiếu cờ với audit
 
-`ket-qua/checks.py` có 5 hàm `rule_*`: `rule_day`, `rule_size`, `rule_pts`,
-`rule_center` và `rule_yaw_axis`. Luật `R_CENTER` do Thai đóng góp gắn `E7`
-khi trọng tâm XY của điểm trong hộp cách tâm hộp quá 0,30 m.
+Chạy `scripts/script_eval.py` trên 6 snapshot T/K1 của mỗi vòng. Khớp theo snapshot, frame, ID và mã lỗi. Mẫu số precision gồm các cờ duy nhất. Mẫu số recall gồm các mã lỗi audit đối chiếu được với hộp trong snapshot tương ứng.
 
-## Vòng 1
+| Vòng | Recall theo audit | Precision tối thiểu theo audit |
+| --- | ---: | ---: |
+| 1 | 368/368 (100,0%) | 368/371 (99,2%) |
+| 2 | 9/9 (100,0%) | 9/11 (81,8%) |
 
-`script_eval.py` chạy trên `_T` và `_K1` của cả 3 phần việc, đối chiếu
-368 dòng audit:
+| Luật | Khớp / cờ vòng 1 | Khớp / cờ vòng 2 |
+| --- | ---: | ---: |
+| `R_CENTER` | 300/300 | 8/8 |
+| `R_DAY` | 42/42 | 0/0 |
+| `R_PTS` | 11/11 | 0/0 |
+| `R_YAW_AXIS` | 9/9 | 1/1 |
+| `R_SIZE` | 6/6 | 0/0 |
+| `R_GROUND_ONLY` | 0/3 | 0/2 |
 
-- Recall: 1,000.
-- Precision tối thiểu: 1,000.
-- `R_CENTER`: 300 cờ, khớp 300.
-- `R_DAY`: 42 cờ, khớp 42.
-- `R_PTS`: 11 cờ, khớp 11.
-- `R_SIZE`: 6 cờ, khớp 6.
-- `R_YAW_AXIS`: 9 cờ, khớp 9.
+`R_CENTER` khớp nhiều dòng audit nhất ở vòng 1. Nhật ký gốc của hai vòng ghi tên luật ở các dòng tương ứng với cờ script. Các tỷ lệ trên đo mức khớp với nhật ký này. Đánh giá chất lượng nhãn có bằng chứng riêng ở [QC5](decision.md). Ô 0/0 nghĩa là luật không có cờ ở vòng đó.
 
-Precision là giá trị tối thiểu vì cờ chưa có dòng audit cần mở bằng
-`bev_viz.py` trước khi gọi là báo nhầm.
+`R_GROUND_ONLY` gắn E6 nếu có ít nhất 8 điểm trong hộp, ít nhất 95% nằm trong ±0,15 m quanh nền ước lượng và hộp không đặt che khuất. Ở `s02f02 #4037`, luật gắn cờ trên T và K1 của cả hai vòng. Cam05/cam09 và 12 điểm gần nền ở snapshot v1 xác nhận đây là mặt đường cạnh xe đã có hộp. Ca này nằm ngoài audit cũ. `s04f56 #6766` có cờ trên K1 vòng 1 và cần đối chiếu trước khi phân loại. Cây, rào và vật thể bị thiếu hộp vẫn cần xem trực tiếp.
 
-## Vòng 2
+`R_YAW_AXIS` đo trục không phân biệt đầu và đuôi. `s01f11 #3902` là một ca ngược đầu được QC5 xác minh bằng hai hướng camera trong khi trục hộp vẫn khớp.
 
-`audit_log_r2.csv` ghi 9 cờ có thể đối chiếu:
+## Cổng kiểm tra vòng 2
 
-- Recall: 1,000.
-- Precision tối thiểu: 1,000.
-- `R_CENTER`: 8 cờ, khớp 8.
-- `R_YAW_AXIS`: 1 cờ, khớp 1.
+Chạy lại checks trên cả 9 snapshot đã lưu. Các số bên dưới là kết quả chạy lại phục vụ bàn giao, bao gồm luật vừa bổ sung.
 
-Các cờ còn lại trong `_T`/`_K1` chưa có dòng audit nên không được diễn giải
-thành “0 lỗi”. Bảng cờ giữ mọi kết quả để mở lại bằng `bev_viz.py`.
+| Phần | Cờ sau T | Cờ sau K1 | Cờ sau K2 | Hộp sau K2 |
+| --- | ---: | ---: | ---: | ---: |
+| L1 | 4 | 2 | 2 | 75 |
+| L2 | 5 | 0 | 0 | 101 |
+| L3 | 0 | 0 | 0 | 179 |
 
-## Hành động
+| Phần | Hộp còn cờ K2 | Luật | Mã |
+| --- | --- | --- | --- |
+| L1 | `s01f11 #3910` | `R_CENTER` | E7 |
+| L1 | `s02f02 #4037` | `R_GROUND_ONLY` | E6 |
 
-- Vòng 1 đã tạo và khóa 3 snapshot K2 cho L1/L2/L3.
-- Vòng 2 đã tạo `_T`, `_K1`, `_K2` cho cả 3 phần việc.
-- L2 và L3 có 0 cờ checks ở snapshot K2.
-- L1 còn 1 cờ `R_CENTER` ở `r2_L1_K2.csv`; ca này được giữ chờ xác nhận
-  camera và không được ghi là “đúng”.
+Giữ bộ K2 đã khóa để đối chiếu QC5 theo cùng phiên bản. Xử lý các cờ còn lại theo bằng chứng camera/LiDAR, gồm hộp ma #4037 đã được xác minh. Với E7, đo cụm điểm cùng góc camera trước khi dời tâm.

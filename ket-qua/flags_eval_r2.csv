@@ -1,6 +1,8 @@
 snapshot,frame,box_id,ma_loi,luat,khop_audit
 r2_L1_K1.csv,s01f11,3910,E7,R_CENTER,1
+r2_L1_K1.csv,s02f02,4037,E6,R_GROUND_ONLY,0
 r2_L1_T.csv,s01f11,3910,E7,R_CENTER,1
+r2_L1_T.csv,s02f02,4037,E6,R_GROUND_ONLY,0
 r2_L1_T.csv,s02f33,4053,E1,R_YAW_AXIS,1
 r2_L1_T.csv,s02f33,4053,E7,R_CENTER,1
 r2_L2_T.csv,s03f10,6631,E7,R_CENTER,1
