@@ -1,1 +1,7 @@
 lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s01f11,E5-L1-1-PENDING,cho_phan_xu,,,E5,pending,R-N73-02,Camera confirmation pending,Thai,Coach,Frame scan recorded; E5 awaiting camera confirmation
+L1,s01f37,E5-L1-2-PENDING,cho_phan_xu,,,E5,pending,R-N73-02,Camera confirmation pending,Thai,Coach,Frame scan recorded; E5 awaiting camera confirmation
+L2,s03f10,E5-L2-1-PENDING,cho_phan_xu,,,E5,pending,R-N73-02,Camera confirmation pending,Thai,Coach,Frame scan recorded; E5 awaiting camera confirmation
+L2,s03f23,E5-L2-2-PENDING,cho_phan_xu,,,E5,pending,R-N73-02,Camera confirmation pending,Thai,Coach,Frame scan recorded; E5 awaiting camera confirmation
+L3,s05f05,E5-L3-1-PENDING,cho_phan_xu,,,E5,pending,R-N73-02,Camera confirmation pending,Thai,Coach,Frame scan recorded; E5 awaiting camera confirmation
+L3,s05f09,E5-L3-2-PENDING,cho_phan_xu,,,E5,pending,R-N73-02,Camera confirmation pending,Thai,Coach,Frame scan recorded; E5 awaiting camera confirmation

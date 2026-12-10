@@ -73,6 +73,14 @@ def rule_pts(box, ctx):
     return ["E6"] if len(ctx.points_in_box(box)) < 5 else []
 
 
+def rule_center(box, ctx):
+    points = ctx.points_in_box(box)
+    if len(points) < 5:
+        return []
+    center = points[:, :2].mean(axis=0)
+    return ["E7"] if math.hypot(center[0] - box["x"], center[1] - box["y"]) > 0.3 else []
+
+
 def rule_yaw_axis(box, ctx):
     if box["cls"] not in {"Car", "Truck", "Bus"} or box["occluded"]:
         return []

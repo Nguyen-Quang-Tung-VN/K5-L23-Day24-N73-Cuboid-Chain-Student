@@ -45,3 +45,17 @@ Bản sau lượt T còn 32 cờ để xem lại, gồm 24 cờ đáy, 4 cờ k�
 Đề xuất `ĐX-HOC-01` làm rõ cách xử lý cờ `R_PTS` với hai ca có cùng 1 điểm trong hộp nhưng bằng chứng camera khác nhau. Xem [phiếu đề xuất](cr_form.csv).
 
 Điểm cần cải thiện của Hoc là rà hộp ma trước khi bàn giao. Trước vòng 2, xác định số nền bằng số E6 được K1 xác nhận trên snapshot `T` của L2 trên mỗi 10 hộp. Thao tác cải thiện là quét lại dải phân cách, hàng rào và vùng gần xe mang cảm biến rồi kiểm cờ thưa điểm bằng camera trước khi lưu. Nếu số nền lớn hơn 0, mục tiêu đề xuất là giảm ít nhất 50% theo cùng cách tính ở vòng 2. Chốt chỉ số và giá trị mục tiêu sau khi có audit vòng 1.
+
+## Phần việc của Thai
+
+Thai giữ vai tác giả L3, nghiệm thu QC 5 và trình bày. L3 gồm
+`s05f05`, `s05f09`, `s05f16`, `s05f17`, `s05f25`, `s05f48`.
+
+- Tạo task CVAT 25 từ đúng bộ `data/Data-VF/sequence_05`, gồm 6 frame và 7
+  ảnh camera mỗi frame.
+- Chạy PointPillars cho 6 frame, nạp 188 hộp r0 và xuất snapshot.
+- Đóng góp `R_CENTER` để gắn E7 khi tâm hộp cách trọng tâm điểm trong hộp
+  quá 0,30 m.
+- Dùng 161 dòng audit L3 để đo script; recall và precision tối thiểu đều 1,000
+  trên phạm vi audit có thể đối chiếu.
+- Chốt snapshot K2 của L3 với 179 hộp và 0 cờ checks.

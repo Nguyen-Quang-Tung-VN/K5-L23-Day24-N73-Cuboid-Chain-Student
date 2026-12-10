@@ -1,0 +1,20 @@
+{
+  "loi_tac_gia": [
+    {
+      "tac_gia": "Hoc",
+      "ma_loi": "E7",
+      "so_loi": 5
+    },
+    {
+      "tac_gia": "Tung",
+      "ma_loi": "E1",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Tung",
+      "ma_loi": "E7",
+      "so_loi": 2
+    }
+  ],
+  "loi_con_ton_sau_k1": []
+}
